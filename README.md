@@ -54,27 +54,21 @@ The dashboard focuses on important HR metrics such as:
 The analysis provides insights into:
 
 ### 👥 Workforce Analysis
-
 Understand employee distribution across departments, roles, and demographics.
 
 ### 📉 Attrition Analysis
-
 Identify employee turnover patterns and areas with higher attrition.
 
 ### 🏢 Department Analysis
-
 Compare workforce size and employee trends across different departments.
 
 ### 💼 Job Role Analysis
-
 Analyze employee distribution and attrition across various job roles.
 
 ### 💰 Salary Analysis
-
 Explore salary patterns and their relationship with employee characteristics.
 
 ### 👨‍👩‍👧 Demographic Analysis
-
 Analyze workforce composition based on age, gender, education, and other available attributes.
 
 ---
@@ -177,12 +171,7 @@ This project demonstrates how HR data can be transformed into actionable insight
 
 ## 📸 Dashboard Preview
 
-Add your dashboard screenshot here:
-
-``` ## Markdown 
-[HR Analytics Dashboard](Screenshots/dashboard.png)
-```
-<img width="956" height="509" alt="Screenshot 2026-08-26 214046" src="https://github.com/user-attachments/assets/b58ba4cd-d0c1-462d-a455-3402c0a5d6e1" />
+<img width="956" height="509" alt="HR Analytics Dashboard Preview" src="https://github.com/user-attachments/assets/b58ba4cd-d0c1-462d-a455-3402c0a5d6e1" />
 
 ---
 
@@ -199,10 +188,9 @@ Add your dashboard screenshot here:
 
 ## 👨‍💻 Author
 
-**Aditya Kalyan**  connect by linkedin : https://www.linkedin.com/in/adityaakalyan/ 
-
+**Aditya Kalyan**
 Data Analyst | Data Analytics Trainer
-
+🔗 [LinkedIn](https://www.linkedin.com/in/adityaakalyan/)
 **Skills:** SQL | Power BI | DAX | Python | Excel | ETL | Data Visualization
 
 ---
